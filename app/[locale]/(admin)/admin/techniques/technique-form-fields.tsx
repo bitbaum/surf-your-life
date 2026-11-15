@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { Select } from "@/components/ui/select";
 import {
   TECHNIQUE_CATEGORIES,
@@ -28,6 +28,7 @@ type FieldBinder = (key: keyof TechniqueFormState) => {
   onChange: (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>,
   ) => void;
+  onValueChange: (next: string) => void;
 };
 
 interface TechniqueFormFieldsProps {
@@ -63,16 +64,18 @@ export function TechniqueFormFields({ field }: TechniqueFormFieldsProps) {
         </Select>
       </div>
 
-      <Textarea
+      <ProseField
         label={t("fieldDescription")}
-        {...field("description")}
+        value={field("description").value}
+        onValueChange={field("description").onValueChange}
         rows={2}
         maxLength={FIELD_MAX_NOTES}
       />
 
-      <Textarea
+      <ProseField
         label={t("fieldInstructions")}
-        {...field("instructions")}
+        value={field("instructions").value}
+        onValueChange={field("instructions").onValueChange}
         rows={4}
         maxLength={FIELD_MAX_LONG}
         placeholder={t("instructionsPlaceholder")}

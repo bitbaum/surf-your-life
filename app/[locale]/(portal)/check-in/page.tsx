@@ -6,7 +6,7 @@ import { useRouter } from "@/i18n/navigation";
 import { useAiForm } from "@fleet/ai-forms/react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import {
   ENERGY_SCALE,
   PEM_SEVERITY_SCALE,
@@ -186,9 +186,9 @@ export default function CheckInPage() {
             <CardDescription>{t("journalDescription")}</CardDescription>
           </CardHeader>
           <CardContent>
-            <Textarea
+            <ProseField
               value={String(v.journalEntry ?? "")}
-              onChange={(e) => form.setValue("journalEntry", e.target.value)}
+              onValueChange={(v) => form.setValue("journalEntry", v)}
               placeholder={t("journalPlaceholder")}
               maxLength={FIELD_MAX_JOURNAL}
               rows={4}

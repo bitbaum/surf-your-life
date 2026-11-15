@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Modal } from "@/components/ui/modal";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { MessageSquare } from "lucide-react";
 import { FIELD_MAX_TITLE, FIELD_MAX_MESSAGE } from "@/lib/constants";
 
@@ -82,9 +82,9 @@ export function NewThreadButton({
 
             <div className="flex flex-col gap-1.5">
               <label className="text-sm font-medium text-slate-700">{t("messageLabel")}</label>
-              <Textarea
+              <ProseField
                 value={form.body}
-                onChange={(e) => setForm((f) => ({ ...f, body: e.target.value }))}
+                onValueChange={(v) => setForm((f) => ({ ...f, body: v }))}
                 placeholder={t("messagePlaceholder")}
                 rows={4}
                 required

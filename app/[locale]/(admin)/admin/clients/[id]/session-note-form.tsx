@@ -3,8 +3,7 @@
 import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import {
   DOC_TYPE_I18N_KEYS,
   DOC_TYPE_BADGE_CLASSES,
@@ -70,14 +69,16 @@ export function SessionNoteForm({ clientId, onSaved, onCancel }: Props) {
         ))}
       </div>
       <div>
-        <label className={`${COMPACT_LABEL_CLS} block mb-1`}>
-          {t("titleLabel")}{" "}
-          <span className="text-slate-400 font-normal normal-case">{t("optional")}</span>
-        </label>
-        <Input
-          type="text"
+        <ProseField
+          label={
+            <>
+              {t("titleLabel")}{" "}
+              <span className="text-slate-400 font-normal normal-case">{t("optional")}</span>
+            </>
+          }
+          multiline={false}
           value={title}
-          onChange={(e) => setTitle(e.target.value)}
+          onValueChange={(v) => setTitle(v)}
           placeholder={t("titlePlaceholder")}
           maxLength={FIELD_MAX_TITLE}
         />
@@ -86,9 +87,9 @@ export function SessionNoteForm({ clientId, onSaved, onCancel }: Props) {
         <label className={`${COMPACT_LABEL_CLS} block mb-1`}>
           {t("contentLabel")} <span className="text-red-400">*</span>
         </label>
-        <Textarea
+        <ProseField
           value={content}
-          onChange={(e) => setContent(e.target.value)}
+          onValueChange={(v) => setContent(v)}
           placeholder={t("contentPlaceholder")}
           rows={5}
           required

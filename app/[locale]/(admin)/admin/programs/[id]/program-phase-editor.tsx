@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { Plus, Trash2 } from "lucide-react";
 import { FIELD_MAX_TITLE, FIELD_MAX_LONG, PROGRAM_DURATION_WEEKS_MAX } from "@/lib/constants";
 import type { ProgramPhase } from "@/lib/domain/program";
@@ -65,9 +65,9 @@ export function ProgramProgramPhaseEditor({ phases, onAdd, onUpdate, onRemove }:
             </div>
             <div className="flex flex-col gap-1">
               <label className="text-xs text-slate-500">{t("phaseGuidance")}</label>
-              <Textarea
+              <ProseField
                 value={phase.guidance}
-                onChange={(e) => onUpdate(i, "guidance", e.target.value)}
+                onValueChange={(v) => onUpdate(i, "guidance", v)}
                 placeholder={t("phaseGuidancePlaceholder")}
                 maxLength={FIELD_MAX_LONG}
                 rows={3}

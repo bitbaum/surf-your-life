@@ -1,6 +1,6 @@
 "use client";
 import { useTranslations } from "next-intl";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import type { FormState } from "../profile-form.helpers";
 
 export function StepStory({
@@ -14,17 +14,17 @@ export function StepStory({
 
   return (
     <div className="flex flex-col gap-4">
-      <Textarea
+      <ProseField
         label={t("situationLabel")}
         value={form.currentSituation}
-        onChange={(e) => onChange("currentSituation", e.target.value)}
+        onValueChange={(v) => onChange("currentSituation", v)}
         rows={5}
         placeholder={t("situationPlaceholder")}
       />
-      <Textarea
+      <ProseField
         label={t("goalsLabel")}
         value={form.goals}
-        onChange={(e) => onChange("goals", e.target.value)}
+        onValueChange={(v) => onChange("goals", v)}
         rows={5}
         placeholder={t("goalsPlaceholder")}
       />

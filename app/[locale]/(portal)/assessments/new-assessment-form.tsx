@@ -4,7 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { useRouter } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { CAPACITY_SCALE, ASSESSMENT_DIMENSIONS, FIELD_MAX_LONG } from "@/lib/constants";
 
 export function NewAssessmentForm({ onDone }: { onDone: () => void }) {
@@ -118,9 +118,9 @@ export function NewAssessmentForm({ onDone }: { onDone: () => void }) {
         <label className="text-sm font-medium text-slate-700 block mb-1.5">
           {t("notes")} <span className="text-slate-400 font-normal">{t("optional")}</span>
         </label>
-        <Textarea
+        <ProseField
           value={notes}
-          onChange={(e) => setNotes(e.target.value)}
+          onValueChange={(v) => setNotes(v)}
           placeholder={t("notesPlaceholder")}
           maxLength={FIELD_MAX_LONG}
           rows={3}

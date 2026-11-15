@@ -57,6 +57,7 @@ export function TechniqueForm({ technique, onClose, onSaved }: TechniqueFormProp
     value: form[key],
     onChange: (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) =>
       setForm((f) => ({ ...f, [key]: e.target.value })),
+    onValueChange: (v: string) => setForm((f) => ({ ...f, [key]: v })),
   });
 
   return (

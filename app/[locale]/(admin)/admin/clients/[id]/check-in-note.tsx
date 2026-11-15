@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { PRACTITIONER_NOTE_MAX_LENGTH } from "@/lib/constants";
+import { ProseField } from "@/components/ui/prose-field";
 import { formatDate } from "@/lib/utils";
 
 interface Props {
@@ -77,13 +78,12 @@ export function CheckInNote({ checkInId, existingNote, existingNoteAt }: Props) 
 
       {open && (
         <div className="mt-2">
-          <textarea
+          <ProseField
             value={text}
-            onChange={(e) => setText(e.target.value)}
+            onValueChange={(v) => setText(v)}
             maxLength={PRACTITIONER_NOTE_MAX_LENGTH}
             rows={3}
             placeholder={t("placeholder")}
-            className="w-full text-sm border border-slate-200 rounded-lg px-3 py-2 resize-none focus:outline-none focus:ring-2 focus:ring-teal-500 focus:border-transparent placeholder:text-slate-300"
             autoFocus
           />
           <div className="flex items-center justify-between mt-1.5">
