@@ -1,7 +1,7 @@
 "use client";
 import { useTranslations } from "next-intl";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { QUALITY_SCALE, HEIGHT_CM, WEIGHT_KG } from "@/lib/constants";
 import type { FormState } from "../profile-form.helpers";
 
@@ -82,10 +82,10 @@ export function StepLifestyle({
         onChange={(e) => onChange("sleepSchedule", e.target.value)}
         placeholder={t("sleepSchedulePlaceholder")}
       />
-      <Textarea
+      <ProseField
         label={t("alcoholTobaccoLabel")}
         value={form.alcoholTobacco}
-        onChange={(e) => onChange("alcoholTobacco", e.target.value)}
+        onValueChange={(v) => onChange("alcoholTobacco", v)}
         rows={2}
         placeholder={t("alcoholTobaccoPlaceholder")}
       />

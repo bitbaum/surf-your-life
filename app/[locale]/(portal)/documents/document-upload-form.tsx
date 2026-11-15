@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { ProseField } from "@/components/ui/prose-field";
 import { DOCUMENT_UPLOAD_MAX_CONTENT, FIELD_MAX_TITLE } from "@/lib/constants";
 
 interface Props {
@@ -46,27 +47,25 @@ export function DocumentUploadForm({ onCancel }: Props) {
       <p className="text-sm font-medium text-slate-700">{t("formTitle")}</p>
 
       <div>
-        <label className="block text-xs font-medium text-slate-600 mb-1">{t("fieldTitle")}</label>
-        <input
-          type="text"
+        <ProseField
+          label={t("fieldTitle")}
+          multiline={false}
           value={form.title}
-          onChange={(e) => setForm((f) => ({ ...f, title: e.target.value }))}
+          onValueChange={(v) => setForm((f) => ({ ...f, title: v }))}
           maxLength={FIELD_MAX_TITLE}
           placeholder={t("fieldTitlePlaceholder")}
-          className="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-teal-500"
         />
       </div>
 
       <div>
         <label className="block text-xs font-medium text-slate-600 mb-1">{t("fieldContent")}</label>
-        <textarea
+        <ProseField
           required
           value={form.content}
-          onChange={(e) => setForm((f) => ({ ...f, content: e.target.value }))}
+          onValueChange={(v) => setForm((f) => ({ ...f, content: v }))}
           maxLength={DOCUMENT_UPLOAD_MAX_CONTENT}
           placeholder={t("fieldContentPlaceholder")}
           rows={6}
-          className="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm bg-white resize-none focus:outline-none focus:ring-2 focus:ring-teal-500"
         />
         <p className="text-xs text-slate-400 mt-1 text-right">
           {form.content.length} / {DOCUMENT_UPLOAD_MAX_CONTENT}

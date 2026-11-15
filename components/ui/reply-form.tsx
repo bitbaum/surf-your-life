@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
+import { ProseField } from "@/components/ui/prose-field";
 import { Button } from "@/components/ui/button";
 
 export function ReplyForm({ threadId }: { threadId: string }) {
@@ -36,13 +37,12 @@ export function ReplyForm({ threadId }: { threadId: string }) {
 
   return (
     <form onSubmit={handleSubmit} className="flex flex-col gap-2">
-      <textarea
+      <ProseField
         value={body}
-        onChange={(e) => setBody(e.target.value)}
+        onValueChange={(v) => setBody(v)}
         placeholder={t("replyPlaceholder")}
         rows={3}
         disabled={sending}
-        className="w-full rounded-element border border-border px-3 py-2 text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:ring-2 focus:ring-brand-ring resize-none disabled:opacity-50"
       />
       {error && <p className="text-xs text-error">{error}</p>}
       <div className="flex justify-end">

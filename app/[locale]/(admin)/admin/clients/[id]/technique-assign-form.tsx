@@ -5,6 +5,7 @@ import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
+import { ProseField } from "@/components/ui/prose-field";
 import { Select } from "@/components/ui/select";
 import type { Technique } from "@/lib/db/schema";
 import { localDateString } from "@/lib/utils";
@@ -91,14 +92,13 @@ export function TechniqueAssignForm({
         <span className="ml-2 text-xs text-slate-400">{t("perDay")}</span>
       </div>
       <div>
-        <label className="block text-xs font-medium text-slate-700 mb-1">{t("fieldNotes")}</label>
-        <input
-          type="text"
+        <ProseField
+          label={t("fieldNotes")}
+          multiline={false}
           maxLength={FIELD_MAX_TITLE}
           placeholder={t("notesPlaceholder")}
           value={form.notes}
-          onChange={(e) => setForm((f) => ({ ...f, notes: e.target.value }))}
-          className="w-full px-3 py-2 border border-slate-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-teal-500"
+          onValueChange={(v) => setForm((f) => ({ ...f, notes: v }))}
         />
       </div>
       <div className="flex gap-2 justify-end">

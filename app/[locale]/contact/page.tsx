@@ -6,7 +6,7 @@ import { Link } from "@/i18n/navigation";
 import { MarketingNav } from "@/components/marketing/nav";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { CheckCircle, Waves } from "lucide-react";
 
 export default function ContactPage() {
@@ -98,9 +98,9 @@ export default function ContactPage() {
                   {t("message")}{" "}
                   <span className="text-slate-400 font-normal">{t("messageOptional")}</span>
                 </label>
-                <Textarea
+                <ProseField
                   value={form.message}
-                  onChange={(e) => set("message", e.target.value)}
+                  onValueChange={(v) => set("message", v)}
                   rows={4}
                   placeholder={t("messagePlaceholder")}
                 />

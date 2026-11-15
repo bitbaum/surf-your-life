@@ -2,7 +2,7 @@
 
 import { useTranslations } from "next-intl";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { Select } from "@/components/ui/select";
 import {
   MAIN_CONCERNS,
@@ -43,11 +43,11 @@ export function ProgramBasicFields({ form, onChange }: Props) {
         />
       </div>
 
-      <Textarea
+      <ProseField
         id="edit-description"
         label={t("fieldDescription")}
         value={form.description}
-        onChange={(e) => onChange("description", e.target.value)}
+        onValueChange={(v) => onChange("description", v)}
         maxLength={FIELD_MAX_LONG}
         rows={3}
       />

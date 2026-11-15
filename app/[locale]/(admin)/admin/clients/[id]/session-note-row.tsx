@@ -4,8 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Trash2, ChevronDown, ChevronUp, Pencil, X, Check } from "lucide-react";
 import { formatDate } from "@/lib/utils";
-import { Textarea } from "@/components/ui/textarea";
-import { Input } from "@/components/ui/input";
+import { ProseField } from "@/components/ui/prose-field";
 import { DOC_TYPE_I18N_KEYS, DOC_TYPE_BADGE_CLASSES, FIELD_MAX_TITLE } from "@/lib/constants";
 import type { DocWithAuthor } from "./session-notes-list";
 
@@ -51,16 +50,17 @@ export function NoteRow({ doc, onDelete, onEdit }: Props) {
   if (editing) {
     return (
       <div className="py-3 flex flex-col gap-2">
-        <Input
+        <ProseField
+          multiline={false}
           value={editTitle}
-          onChange={(e) => setEditTitle(e.target.value)}
+          onValueChange={(v) => setEditTitle(v)}
           placeholder={t("titlePlaceholder")}
           maxLength={FIELD_MAX_TITLE}
-          className="text-sm"
         />
-        <Textarea
+        <ProseField
           value={editContent}
-          onChange={(e) => setEditContent(e.target.value)}
+          onValueChange={(v) => setEditContent(v)}
+          ariaLabel={t("contentLabel")}
           rows={4}
           required
           autoFocus

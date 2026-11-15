@@ -1,8 +1,8 @@
 "use client";
 
 import { useTranslations } from "next-intl";
-import { Textarea } from "@/components/ui/textarea";
-import { FIELD_MAX_JOURNAL, COMPACT_LABEL_CLS } from "@/lib/constants";
+import { ProseField } from "@/components/ui/prose-field";
+import { FIELD_MAX_JOURNAL } from "@/lib/constants";
 
 interface Props {
   hasJournal: boolean;
@@ -32,13 +32,15 @@ export function EditTextFields({
   if (hasJournal) {
     return (
       <div>
-        <label className={`${COMPACT_LABEL_CLS} block mb-1.5`}>
-          {t("editJournalLabel")}{" "}
-          <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
-        </label>
-        <Textarea
+        <ProseField
+          label={
+            <>
+              {t("editJournalLabel")}{" "}
+              <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
+            </>
+          }
           value={journalEntry}
-          onChange={(e) => setJournalEntry(e.target.value)}
+          onValueChange={(v) => setJournalEntry(v)}
           rows={4}
           maxLength={FIELD_MAX_JOURNAL}
         />
@@ -49,25 +51,43 @@ export function EditTextFields({
   return (
     <>
       <div>
-        <label className={`${COMPACT_LABEL_CLS} block mb-1.5`}>
-          {t("editWinsLabel")}{" "}
-          <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
-        </label>
-        <Textarea value={wins} onChange={(e) => setWins(e.target.value)} rows={2} />
+        <ProseField
+          label={
+            <>
+              {t("editWinsLabel")}{" "}
+              <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
+            </>
+          }
+          value={wins}
+          onValueChange={(v) => setWins(v)}
+          rows={2}
+        />
       </div>
       <div>
-        <label className={`${COMPACT_LABEL_CLS} block mb-1.5`}>
-          {t("editChallengesLabel")}{" "}
-          <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
-        </label>
-        <Textarea value={challenges} onChange={(e) => setChallenges(e.target.value)} rows={2} />
+        <ProseField
+          label={
+            <>
+              {t("editChallengesLabel")}{" "}
+              <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
+            </>
+          }
+          value={challenges}
+          onValueChange={(v) => setChallenges(v)}
+          rows={2}
+        />
       </div>
       <div>
-        <label className={`${COMPACT_LABEL_CLS} block mb-1.5`}>
-          {t("editNotesLabel")}{" "}
-          <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
-        </label>
-        <Textarea value={notes} onChange={(e) => setNotes(e.target.value)} rows={3} />
+        <ProseField
+          label={
+            <>
+              {t("editNotesLabel")}{" "}
+              <span className="text-slate-400 font-normal normal-case">{t("editOptional")}</span>
+            </>
+          }
+          value={notes}
+          onValueChange={(v) => setNotes(v)}
+          rows={3}
+        />
       </div>
     </>
   );

@@ -1,7 +1,7 @@
 "use client";
 import { useTranslations } from "next-intl";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import type { FormState } from "../profile-form.helpers";
 
 export function StepHealth({
@@ -27,17 +27,17 @@ export function StepHealth({
           {t("prevTherapyLabel")}
         </label>
       </div>
-      <Textarea
+      <ProseField
         label={t("diagnosesLabel")}
         value={form.existingDiagnoses}
-        onChange={(e) => onChange("existingDiagnoses", e.target.value)}
+        onValueChange={(v) => onChange("existingDiagnoses", v)}
         rows={2}
         placeholder={t("diagnosesPlaceholder")}
       />
-      <Textarea
+      <ProseField
         label={t("familyHistoryLabel")}
         value={form.familyHistory}
-        onChange={(e) => onChange("familyHistory", e.target.value)}
+        onValueChange={(v) => onChange("familyHistory", v)}
         rows={2}
         placeholder={t("familyHistoryPlaceholder")}
       />
