@@ -1687,5 +1687,67 @@
       "heading": "10. Änderungen dieser Erklärung",
       "body": "Wir können diese Erklärung anpassen, wenn sich unser Angebot oder die rechtlichen Anforderungen ändern. Wesentliche Änderungen teilen wir registrierten Nutzerinnen und Nutzern mindestens 14 Tage vor Inkrafttreten per E-Mail mit. Die aktuelle Fassung ist immer unter dieser Adresse verfügbar."
     }
+  },
+  "messenger": {
+    "title": "Nachrichten",
+    "search": "Unterhaltungen durchsuchen",
+    "searchPlaceholder": "Betreff, Name oder Nachricht",
+    "filter": "Welche Unterhaltungen",
+    "filterAll": "Alle",
+    "filterUnread": "Ungelesen",
+    "listEmpty": "Noch keine Unterhaltungen.",
+    "noMatch": "Keine Unterhaltung passt zu «{query}».",
+    "noUnread": "Nichts Ungelesenes.",
+    "listFailed": "Ihre Unterhaltungen konnten nicht geladen werden.",
+    "retry": "Erneut versuchen",
+    "loading": "Wird geladen",
+    "unread": "{n} ungelesen",
+    "conversations": "Unterhaltungen",
+    "pickOne": "Wählen Sie eine Unterhaltung oder beginnen Sie eine neue.",
+    "back": "Zurück zu den Unterhaltungen",
+    "more": "Mehr",
+    "thread": "Unterhaltung: {name}",
+    "threadEmpty": "Noch keine Nachrichten.",
+    "threadFailed": "Die Nachrichten konnten nicht geladen werden.",
+    "loadOlder": "Frühere Nachrichten",
+    "loadingOlder": "Frühere Nachrichten werden geladen",
+    "olderFailed": "Frühere Nachrichten konnten nicht geladen werden. Erneut versuchen",
+    "newMessages": "Neu",
+    "jump": "Zur neuesten Nachricht",
+    "you": "Sie",
+    "sending": "Wird gesendet",
+    "sent": "Gesendet",
+    "delivered": "Zugestellt",
+    "read": "Gelesen",
+    "notSent": "Nicht gesendet.",
+    "retrySend": "Erneut versuchen",
+    "discard": "Löschen",
+    "dismiss": "Schliessen",
+    "reconnecting": "Verbindung wird wiederhergestellt…",
+    "offline": "Sie sind offline. Neue Nachrichten erscheinen, sobald Sie wieder verbunden sind.",
+    "placeholder": "Nachricht",
+    "composer": "Nachricht schreiben",
+    "send": "Nachricht senden",
+    "sendFailed": "Die Nachricht wurde nicht gesendet. Sie steht noch im Feld; bitte erneut versuchen.",
+    "actions": "Nachricht",
+    "copy": "Text kopieren",
+    "emptyMessage": "Diese Nachricht kann nicht angezeigt werden.",
+    "reply": "Antworten",
+    "replyingTo": "Antwort an {name}",
+    "quoted": "Zur beantworteten Nachricht",
+    "cancel": "Abbrechen",
+    "people": "{n} Personen",
+    "days": {
+      "today": "Heute",
+      "yesterday": "Gestern"
+    },
+    "titles": {
+      "self": "Notizen an mich",
+      "more": "{names} und {n} weitere"
+    },
+    "preview": {
+      "you": "Sie: ",
+      "empty": "Noch keine Nachrichten"
+    }
   }
 }

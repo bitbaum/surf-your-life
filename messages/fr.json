@@ -1687,5 +1687,67 @@
       "heading": "10. Modifications de cette politique",
       "body": "Nous pouvons mettre à jour cette politique lorsque nos services ou les exigences légales évoluent. Les modifications importantes sont communiquées par e-mail aux utilisateurs inscrits au moins 14 jours avant leur entrée en vigueur. La version actuelle est toujours disponible à cette adresse."
     }
+  },
+  "messenger": {
+    "title": "Messages",
+    "search": "Rechercher des conversations",
+    "searchPlaceholder": "Objet, nom ou message",
+    "filter": "Quelles conversations",
+    "filterAll": "Toutes",
+    "filterUnread": "Non lues",
+    "listEmpty": "Aucune conversation pour l’instant.",
+    "noMatch": "Aucune conversation ne correspond à « {query} ».",
+    "noUnread": "Rien de non lu.",
+    "listFailed": "Vos conversations n’ont pas pu être chargées.",
+    "retry": "Réessayer",
+    "loading": "Chargement",
+    "unread": "{n} non lus",
+    "conversations": "Conversations",
+    "pickOne": "Choisissez une conversation ou commencez-en une nouvelle.",
+    "back": "Retour aux conversations",
+    "more": "Plus",
+    "thread": "Conversation : {name}",
+    "threadEmpty": "Aucun message pour l’instant.",
+    "threadFailed": "Les messages n’ont pas pu être chargés.",
+    "loadOlder": "Messages précédents",
+    "loadingOlder": "Chargement des messages précédents",
+    "olderFailed": "Les messages précédents n’ont pas pu être chargés. Réessayer",
+    "newMessages": "Nouveau",
+    "jump": "Aller au dernier message",
+    "you": "Vous",
+    "sending": "Envoi en cours",
+    "sent": "Envoyé",
+    "delivered": "Distribué",
+    "read": "Lu",
+    "notSent": "Non envoyé.",
+    "retrySend": "Réessayer",
+    "discard": "Supprimer",
+    "dismiss": "Fermer",
+    "reconnecting": "Reconnexion…",
+    "offline": "Vous êtes hors ligne. Les nouveaux messages s’afficheront à votre retour.",
+    "placeholder": "Message",
+    "composer": "Écrire un message",
+    "send": "Envoyer le message",
+    "sendFailed": "Le message n’a pas été envoyé. Il est toujours dans le champ ; réessayez.",
+    "actions": "Message",
+    "copy": "Copier le texte",
+    "emptyMessage": "Ce message ne peut pas être affiché.",
+    "reply": "Répondre",
+    "replyingTo": "Réponse à {name}",
+    "quoted": "Aller au message auquel celui-ci répond",
+    "cancel": "Annuler",
+    "people": "{n} personnes",
+    "days": {
+      "today": "Aujourd’hui",
+      "yesterday": "Hier"
+    },
+    "titles": {
+      "self": "Notes pour moi",
+      "more": "{names} et {n} autres"
+    },
+    "preview": {
+      "you": "Vous : ",
+      "empty": "Aucun message pour l’instant"
+    }
   }
 }

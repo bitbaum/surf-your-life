@@ -2,13 +2,9 @@ import { auth } from "@/lib/auth";
 import { db } from "@/lib/db";
 import { threads } from "@/lib/db/schema";
 import { eq } from "drizzle-orm";
-import { markThreadAsReadFor } from "@/lib/db/thread-unread";
 import { notFound } from "next/navigation";
-import { getTranslations, setRequestLocale } from "next-intl/server";
-import { Link } from "@/i18n/navigation";
-import { ArrowLeft } from "lucide-react";
-import { ReplyForm } from "@/components/ui/reply-form";
-import { MessageBubble } from "@/components/ui/message-bubble";
+import { setRequestLocale } from "next-intl/server";
+import { ClinicMessenger } from "@/components/messaging/clinic-messenger";
 
 export default async function AdminThreadPage({
   params,
@@ -21,70 +17,22 @@ export default async function AdminThreadPage({
   const session = await auth();
   if (!session?.user?.id) return null;
 
-  const t = await getTranslations("messages");
-
   const thread = await db.query.threads.findFirst({
     where: eq(threads.id, threadId),
-    with: {
-      client: true,
-      messages: {
-        with: { sender: true },
-        orderBy: (msgs, { asc }) => [asc(msgs.createdAt)],
-      },
-    },
+    columns: { id: true },
   });
-
   if (!thread) notFound();
 
-  await markThreadAsReadFor(threadId, session.user.id);
-
-  const clientName = thread.client?.name ?? thread.client?.email ?? t("teamName");
-
+  // The filterable, paginated list stays at /admin/messages; Back leads there.
   return (
-    <div className="max-w-3xl mx-auto">
-      <div className="mb-6">
-        <Link
-          href="/admin/messages"
-          className="inline-flex items-center gap-1.5 text-sm text-slate-400 hover:text-slate-600 transition-colors"
-        >
-          <ArrowLeft className="w-3.5 h-3.5" />
-          {t("backToMessages")}
-        </Link>
-      </div>
-
-      <div className="mb-6 flex items-start justify-between gap-4">
-        <div>
-          <h1 className="text-2xl font-bold text-slate-900">{thread.subject ?? t("noSubject")}</h1>
-          <p className="text-slate-500 mt-1">{clientName}</p>
-        </div>
-        {thread.client?.id && (
-          <Link
-            href={`/admin/clients/${thread.client.id}`}
-            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-xs font-medium border border-slate-200 text-slate-600 hover:bg-slate-50 hover:border-slate-300 transition-colors flex-shrink-0 mt-1"
-          >
-            {t("viewClientProfile")}
-          </Link>
-        )}
-      </div>
-
-      <div className="flex flex-col gap-3 mb-6">
-        {thread.messages.map((msg) => {
-          const isOwn = msg.senderId === session.user.id;
-          return (
-            <MessageBubble
-              key={msg.id}
-              isOwn={isOwn}
-              senderLabel={isOwn ? t("you") : (msg.sender?.name ?? msg.sender?.email ?? clientName)}
-              createdAt={msg.createdAt}
-              body={msg.body}
-            />
-          );
-        })}
-      </div>
-
-      <div className="sticky bottom-0 bg-slate-50 pt-4 pb-2 border-t border-slate-200">
-        <ReplyForm threadId={threadId} />
-      </div>
-    </div>
+    <ClinicMessenger
+      viewerId={session.user.id}
+      locale={locale}
+      basePath={`/${locale}/admin/messages`}
+      conversationId={threadId}
+      newHref="/admin/messages/new"
+      backHref="/admin/messages"
+      profileBase={`/${locale}/admin/clients`}
+    />
   );
 }
