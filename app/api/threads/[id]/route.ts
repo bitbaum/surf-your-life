@@ -16,9 +16,11 @@ export async function GET(_req: Request, { params }: { params: Promise<{ id: str
   const thread = await db.query.threads.findFirst({
     where: eq(threads.id, id),
     with: {
-      client: true,
+      // Only what a reader sees: never the whole user row (it holds the password hash).
+      client: { columns: { id: true, name: true, email: true } },
       messages: {
-        with: { sender: true },
+        columns: { id: true, body: true, senderId: true, createdAt: true },
+        with: { sender: { columns: { id: true, name: true } } },
         orderBy: (msgs, { asc }) => [asc(msgs.createdAt)],
       },
     },

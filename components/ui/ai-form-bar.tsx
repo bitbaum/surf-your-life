@@ -22,7 +22,7 @@ import { Sparkles, Loader2, Undo2 } from "lucide-react";
 import type { UseAiForm } from "@fleet/ai-forms/react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { FIELD_MAX_MEDIUM } from "@/lib/constants";
 
 interface Props {
@@ -62,9 +62,9 @@ export function AiFormBar({ form, fillPlaceholder, refinePlaceholder }: Props) {
       </CardHeader>
 
       <CardContent className="flex flex-col gap-3">
-        <Textarea
+        <ProseField
           value={instruction}
-          onChange={(e) => setInstruction(e.target.value)}
+          onValueChange={(v) => setInstruction(v)}
           placeholder={isRefining ? refinePlaceholder : fillPlaceholder}
           disabled={form.busy}
           rows={2}

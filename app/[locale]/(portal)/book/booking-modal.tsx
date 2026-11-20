@@ -3,7 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { CheckCircle, X } from "lucide-react";
 import type { Service } from "@/lib/db/schema";
 import { localDateString } from "@/lib/utils";
@@ -105,9 +105,9 @@ export function BookingModal({
                 {t("notes")}{" "}
                 <span className="text-slate-400 font-normal">{t("notesOptional")}</span>
               </label>
-              <Textarea
+              <ProseField
                 value={form.notes}
-                onChange={(e) => setForm((f) => ({ ...f, notes: e.target.value }))}
+                onValueChange={(v) => setForm((f) => ({ ...f, notes: v }))}
                 rows={3}
                 placeholder={t("notesPlaceholder")}
               />

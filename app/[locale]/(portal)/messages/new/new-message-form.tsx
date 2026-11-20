@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { FIELD_MAX_TITLE, FIELD_MAX_MESSAGE } from "@/lib/constants";
 
 export function NewMessageForm() {
@@ -48,10 +48,10 @@ export function NewMessageForm() {
         maxLength={FIELD_MAX_TITLE}
       />
 
-      <Textarea
+      <ProseField
         label={t("message")}
         value={form.body}
-        onChange={(e) => setForm((f) => ({ ...f, body: e.target.value }))}
+        onValueChange={(v) => setForm((f) => ({ ...f, body: v }))}
         placeholder={t("messagePlaceholder")}
         rows={5}
         required

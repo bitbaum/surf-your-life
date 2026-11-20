@@ -7,7 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Modal } from "@/components/ui/modal";
 import { Select } from "@/components/ui/select";
-import { Textarea } from "@/components/ui/textarea";
+import { ProseField } from "@/components/ui/prose-field";
 import { Plus } from "lucide-react";
 import { FIELD_MAX_LONG } from "@/lib/constants";
 
@@ -105,11 +105,11 @@ export function EnrollProgramButton({ clientId, programs }: EnrollProgramButtonP
               />
             </div>
 
-            <Textarea
+            <ProseField
               id="notes"
               label={t("fieldNotes")}
               value={notes}
-              onChange={(e) => setNotes(e.target.value)}
+              onValueChange={(v) => setNotes(v)}
               placeholder={t("fieldNotesPlaceholder")}
               rows={3}
               maxLength={FIELD_MAX_LONG}
