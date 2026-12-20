@@ -11,7 +11,11 @@ interface SocialProofSectionProps {
 export function SocialProofSection({ isLoggedIn }: SocialProofSectionProps) {
   const t = useTranslations("landing");
   const conditions = t.raw("who.conditions") as string[];
-  const testimonials = t.raw("who.testimonials") as Array<{ text: string; author: string }>;
+  // Real, consented client quotes only. None yet: add "who.testimonials" to show the panel.
+  const testimonials = (t.has("who.testimonials") ? t.raw("who.testimonials") : []) as Array<{
+    text: string;
+    author: string;
+  }>;
 
   return (
     <>
@@ -36,21 +40,24 @@ export function SocialProofSection({ isLoggedIn }: SocialProofSectionProps) {
               </div>
             </div>
 
-            <div className="bg-surface-subtle rounded-xl border border-border p-8">
-              <p className="text-sm font-semibold text-ink-faint uppercase tracking-widest mb-6">
-                {t("who.testimonialsLabel")}
-              </p>
-              <div className="flex flex-col gap-6">
-                {testimonials.map(({ text, author }) => (
-                  <div key={author} className="border-l-2 border-brand-on-overlay pl-4">
-                    <p className="text-ink-soft text-sm leading-relaxed italic">
-                      &ldquo;{text}&rdquo;
-                    </p>
-                    <p className="text-xs text-ink-faint mt-2">{author}</p>
-                  </div>
-                ))}
+            {/* Only quotes from real clients who agreed to be quoted; none yet. */}
+            {testimonials.length > 0 && (
+              <div className="bg-surface-subtle rounded-xl border border-border p-8">
+                <p className="text-sm font-semibold text-ink-faint uppercase tracking-widest mb-6">
+                  {t("who.testimonialsLabel")}
+                </p>
+                <div className="flex flex-col gap-6">
+                  {testimonials.map(({ text, author }) => (
+                    <div key={author} className="border-l-2 border-brand-on-overlay pl-4">
+                      <p className="text-ink-soft text-sm leading-relaxed italic">
+                        &ldquo;{text}&rdquo;
+                      </p>
+                      <p className="text-xs text-ink-faint mt-2">{author}</p>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
+            )}
           </div>
         </div>
       </section>
