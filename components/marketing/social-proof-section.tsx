@@ -11,7 +11,11 @@ interface SocialProofSectionProps {
 export function SocialProofSection({ isLoggedIn }: SocialProofSectionProps) {
   const t = useTranslations("landing");
   const conditions = t.raw("who.conditions") as string[];
-  const testimonials = t.raw("who.testimonials") as Array<{ text: string; author: string }>;
+  // Real, consented client quotes only. None yet: add "who.testimonials" to show the panel.
+  const testimonials = (t.has("who.testimonials") ? t.raw("who.testimonials") : []) as Array<{
+    text: string;
+    author: string;
+  }>;
 
   return (
     <>
