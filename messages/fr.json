@@ -79,16 +79,7 @@
       "title": "Des personnes hautement fonctionnelles qui ont frappé un mur",
       "body": "Cadres, médecins, fondateurs, créatifs. Des gens qui ont tout fait correctement et qui ont quand même brûlé — ou qui ne se sont jamais complètement remis du Long COVID, d'une crise de santé ou d'une grande transition de vie.",
       "testimonialsLabel": "Ce que disent nos clients",
-      "testimonials": [
-        {
-          "text": "Je ne réalisais pas à quel point j'étais épuisé jusqu'à ce que je commence à suivre correctement. La structure m'a donné quelque chose à quoi m'accrocher.",
-          "author": "Cadre dirigeant, Zurich"
-        },
-        {
-          "text": "Après 18 mois de Long COVID, c'était le premier programme qui a réellement commencé par comment je me sentais physiquement.",
-          "author": "Médecin, Bâle"
-        }
-      ],
+      "testimonials": [],
       "conditions": [
         "Burnout",
         "Long COVID",
@@ -173,7 +164,7 @@
       },
       {
         "q": "Qu'est-ce que le Vacuul, et pourquoi est-il utilisé?",
-        "a": "Le Vacuul est un dispositif de pression négative pour la partie inférieure du corps qui soutient la circulation, le drainage lymphatique et la récupération au niveau cellulaire. Il est utilisé dans le cadre de la phase de remise à zéro biologique — l'un des nombreux outils fondés sur des preuves dans notre espace performance de 230 m²."
+        "a": "Le Vacuul est une chambre à pression négative pour le bas du corps. Il vise à stimuler la circulation et le flux lymphatique ; nous l'utilisons dans la phase de reset biologique, parmi plusieurs appareils de notre espace de performance de 230 m²."
       },
       {
         "q": "Puis-je continuer à travailler pendant le programme?",
