@@ -6,7 +6,7 @@ import { MarketingFooter } from "@/components/marketing/footer";
 import { auth } from "@/lib/auth";
 import { notFound } from "next/navigation";
 import { ArrowLeft } from "lucide-react";
-import type { Post } from "../types";
+import { publishedPosts } from "../types";
 
 export default async function BlogPostPage({
   params,
@@ -17,7 +17,7 @@ export default async function BlogPostPage({
   setRequestLocale(locale);
   const t = await getTranslations({ locale, namespace: "blog" });
   const session = await auth();
-  const posts = t.raw("posts") as Post[];
+  const posts = publishedPosts(t.has("posts") ? t.raw("posts") : []);
   const post = posts.find((p) => p.slug === slug);
 
   if (!post) notFound();
@@ -53,6 +53,11 @@ export default async function BlogPostPage({
             {post.title}
           </h1>
 
+          <p className="text-sm text-slate-500 mb-6">
+            {t("writtenBy", { author: post.author })}
+            {post.reviewedBy && <> · {t("reviewedBy", { reviewer: post.reviewedBy })}</>}
+          </p>
+
           <p className="text-lg text-slate-500 leading-relaxed mb-8 border-l-4 border-teal-400 pl-4 italic">
             {post.excerpt}
           </p>
@@ -64,6 +69,15 @@ export default async function BlogPostPage({
               </p>
             ))}
           </div>
+
+          <section className="mt-10 pt-6 border-t border-slate-100">
+            <h2 className="text-sm font-semibold text-slate-900 mb-3">{t("sources")}</h2>
+            <ul className="list-disc pl-5 text-sm text-slate-600 space-y-1">
+              {post.sources.map((source) => (
+                <li key={source}>{source}</li>
+              ))}
+            </ul>
+          </section>
         </article>
 
         <div className="mt-16 pt-8 border-t border-slate-100">

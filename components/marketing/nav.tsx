@@ -29,6 +29,10 @@ const MOBILE_LINK =
 export function MarketingNav({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
   const t = useTranslations("nav");
   const [open, setOpen] = useState(false);
+  // No link to a page with nothing on it: the blog is listed only while the
+  // catalogue holds a post (docs/drafts/blog/README.md).
+  const hasPosts = useTranslations("blog").has("posts");
+  const links = NAV_LINKS.filter((link) => link.href !== "/blog" || hasPosts);
 
   return (
     <>
@@ -42,7 +46,7 @@ export function MarketingNav({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
           </Link>
 
           <nav className="hidden lg:flex items-center gap-6">
-            {NAV_LINKS.map(({ href, labelKey, anchor }) =>
+            {links.map(({ href, labelKey, anchor }) =>
               anchor ? (
                 <a key={href} href={href} className={DESKTOP_LINK}>
                   {t(labelKey)}
@@ -95,7 +99,7 @@ export function MarketingNav({ isLoggedIn = false }: { isLoggedIn?: boolean }) {
 
         {open && (
           <div className="lg:hidden border-t border-border-subtle bg-surface px-6 py-3 flex flex-col gap-1">
-            {NAV_LINKS.map(({ href, labelKey, anchor }) =>
+            {links.map(({ href, labelKey, anchor }) =>
               anchor ? (
                 <a key={href} href={href} onClick={() => setOpen(false)} className={MOBILE_LINK}>
                   {t(labelKey)}

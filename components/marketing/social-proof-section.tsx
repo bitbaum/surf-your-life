@@ -2,7 +2,6 @@ import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Waves } from "lucide-react";
-import { NewsletterForm } from "@/components/marketing/newsletter-form";
 
 interface SocialProofSectionProps {
   isLoggedIn: boolean;
@@ -59,17 +58,6 @@ export function SocialProofSection({ isLoggedIn }: SocialProofSectionProps) {
               </div>
             )}
           </div>
-        </div>
-      </section>
-
-      <section className="py-20 px-6 bg-surface border-y border-border-subtle">
-        <div className="max-w-2xl mx-auto text-center">
-          <p className="text-brand text-sm font-semibold tracking-widest uppercase mb-4">
-            {t("newsletter.label")}
-          </p>
-          <h2 className="text-3xl font-bold text-ink mb-3">{t("newsletter.title")}</h2>
-          <p className="text-ink-muted mb-8">{t("newsletter.body")}</p>
-          <NewsletterForm />
         </div>
       </section>
 
