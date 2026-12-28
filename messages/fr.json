@@ -25,7 +25,7 @@
     },
     "trust": ["Guidé par la psychiatrie", "Méthodologie biologie d'abord", "Zollikerstrasse 183"],
     "proof": [
-      "230 m² d'espace performance",
+      "Espace performance",
       "Guidé par la psychiatrie",
       "Programmes individuels",
       "Portail de suivi quotidien",
@@ -104,27 +104,17 @@
         },
         {
           "title": "Suivre & évoluer",
-          "body": "Des check-ins quotidiens dans le portail. Nous voyons les données. Votre programme s'adapte au fur et à mesure de votre rétablissement — pas d'attente jusqu'au prochain rendez-vous."
+          "body": "Des check-ins quotidiens dans le portail. Votre praticien peut les consulter, et le portail lui signale certains schémas. C'est votre praticien qui modifie votre programme, pas le portail."
         }
       ]
     },
     "cta": {
       "title1": "Prêt à démarrer",
       "title2": "votre programme?",
-      "body": "Créez votre compte, complétez le bilan d'admission, et nous vous contacterons dans les 24 heures pour planifier votre évaluation initiale.",
+      "body": "Créez votre compte et complétez le bilan d'admission. Nous vous contactons ensuite pour planifier votre évaluation initiale.",
       "button": "Créer votre compte",
       "signIn": "Vous avez déjà un compte →",
       "goToDashboard": "Accéder à votre tableau de bord"
-    },
-    "newsletter": {
-      "label": "Restez informé",
-      "title": "Des insights mensuels sur votre rétablissement",
-      "body": "Conseils pratiques sur le burnout, le Long COVID et la récupération — par l'équipe clinique de Surf Your Life.",
-      "placeholder": "Votre adresse e-mail",
-      "submit": "S'abonner",
-      "loading": "Abonnement en cours…",
-      "success": "C'est fait. À bientôt.",
-      "error": "Une erreur s'est produite. Veuillez réessayer."
     },
     "footer": {
       "address": "Surf Your Life · Zollikerstrasse 183, 8008 Zurich",
@@ -151,7 +141,7 @@
       },
       {
         "q": "Quelle est la durée d'un programme?",
-        "a": "Les programmes durent généralement 12 à 24 semaines, selon votre point de départ et vos objectifs. La première phase se concentre sur la stabilisation biologique (4 à 8 semaines), suivie du travail de réintégration. Le rythme est le vôtre — nous ne précipitions pas la biologie."
+        "a": "Cela dépend de votre point de départ et de vos objectifs. La première phase se concentre sur la stabilisation biologique, suivie du travail de réintégration. Le rythme est le vôtre — nous ne précipitons pas la biologie."
       },
       {
         "q": "Dois-je avoir un diagnostic formel pour rejoindre le programme?",
@@ -159,11 +149,11 @@
       },
       {
         "q": "Ce programme est-il couvert par l'assurance maladie suisse?",
-        "a": "Les consultations psychiatriques peuvent être partiellement couvertes par votre assurance de base (Grundversicherung), selon votre assureur et votre police. Notre équipe peut fournir une documentation pour appuyer votre demande. Les frais de programme eux-mêmes ne sont pas couverts par les plans d'assurance standard."
+        "a": "Cela dépend de votre assureur et de votre police : veuillez le demander à votre assureur avant de commencer. Votre praticien peut déposer des documents, par exemple un rapport, dans votre dossier sur le portail."
       },
       {
         "q": "Qu'est-ce que le Vacuul, et pourquoi est-il utilisé?",
-        "a": "Le Vacuul est une chambre à pression négative pour le bas du corps. Il vise à stimuler la circulation et le flux lymphatique ; nous l'utilisons dans la phase de reset biologique, parmi plusieurs appareils de notre espace de performance de 230 m²."
+        "a": "Le Vacuul est une chambre à pression négative pour le bas du corps. Il vise à stimuler la circulation et le flux lymphatique ; nous l'utilisons dans la phase de reset biologique."
       },
       {
         "q": "Puis-je continuer à travailler pendant le programme?",
@@ -171,7 +161,7 @@
       },
       {
         "q": "Comment fonctionne le portail numérique?",
-        "a": "Après l'inscription, vous accédez à votre portail personnel où vous effectuez des check-ins quotidiens (humeur, énergie, sommeil). Votre équipe clinique examine les données en temps réel et ajuste votre programme entre les rendez-vous. Vous n'avez pas à attendre votre prochaine séance pour obtenir une réponse."
+        "a": "Après l'inscription, vous accédez à votre portail personnel où vous effectuez des check-ins quotidiens (humeur, énergie, sommeil). Votre praticien peut consulter vos check-ins, et le portail lui signale certains schémas, par exemple une forte baisse d'énergie ou plusieurs jours sans check-in. Personne ne surveille le portail en permanence, et il ne remplace pas un rendez-vous. En cas d'urgence, appelez le 144 ; La Main Tendue répond au 143 jour et nuit."
       }
     ]
   },
@@ -183,32 +173,9 @@
     "ctaTitle": "Prêt à démarrer votre rétablissement?",
     "ctaBody": "Rejoignez le programme et faites le premier pas.",
     "ctaButton": "Créer votre compte",
-    "posts": [
-      {
-        "slug": "why-burnout-is-biological",
-        "title": "Pourquoi le burnout est un événement biologique, pas un problème d'état d'esprit",
-        "date": "2026-03-18",
-        "category": "Burnout",
-        "excerpt": "La fatigue persistante, le brouillard cognitif et l'émoussement émotionnel sont des symptômes d'un système nerveux dérégulé — pas des signes de faiblesse. Comprendre la biologie change tout à la façon dont on se rétablit.",
-        "body": "Le burnout est largement incompris. Il est souvent présenté comme un échec motivationnel — un problème d'état d'esprit, de résilience ou d'habitudes de soins personnels. Le tableau clinique raconte une autre histoire.\n\nAu niveau neurobiologique, le burnout implique une activation soutenue de l'axe HPA (hypothalamo-hypophyso-surrénalien) — le système central de réponse au stress du corps. L'exposition prolongée au cortisol perturbe l'architecture du sommeil, supprime le système immunitaire et altère la fonction du cortex préfrontal, qui gouverne la prise de décision, la régulation émotionnelle et la mémoire de travail.\n\nC'est pourquoi le burnout donne l'impression d'avoir perdu soi-même. La biologie a changé. Le «vous» qui performait, se connectait et décidait fonctionne sur une infrastructure dégradée.\n\nL'implication est significative: si le burnout est un événement biologique, la récupération nécessite d'abord une intervention biologique. Le coaching, le travail sur l'état d'esprit et la thérapie par la parole ont une efficacité limitée quand le système nerveux est encore en réponse de menace. Le matériel doit venir avant le logiciel.\n\nChez Surf Your Life, nous séquençons délibérément la récupération. La phase un est toujours la remise à zéro biologique — régulation du sommeil, stabilisation du système nerveux et récupération physique. La phase deux est le travail psychologique et la réintégration. Cette séquence est importante. La sauter explique pourquoi tant de tentatives de récupération échouent."
-      },
-      {
-        "slug": "long-covid-recovery-what-we-know",
-        "title": "Récupération du Long COVID: ce que dit la science en 2026",
-        "date": "2026-02-05",
-        "category": "Long COVID",
-        "excerpt": "La fatigue post-virale est réelle, mesurable et traitable — mais seulement avec des approches qui respectent la physiologie sous-jacente. Voici ce que nous savons actuellement, et ce que nous en faisons.",
-        "body": "Le Long COVID touche environ 10 à 20% des personnes qui contractent le SARS-CoV-2. Les symptômes les plus débilitants — fatigue, troubles cognitifs, malaise post-effort et dysfonction autonome — peuvent persister des mois ou des années après la résolution de l'infection aiguë.\n\nLes mécanismes sont encore à l'étude, mais plusieurs voies ont des preuves solides: microthrombus affectant l'apport en oxygène, dysfonction mitochondriale, activation immunitaire persistante et dérégulation du système nerveux autonome (en particulier les présentations de type POTS).\n\nQue signifie cela pour la récupération?\n\nPremièrement, l'approche standard «pousser à travers la fatigue» est contre-indiquée. Le malaise post-effort (MPE) signifie que la surexertion — physique ou cognitive — peut provoquer des rechutes significatives durant des jours à des semaines. Le rythme n'est pas une métaphore; c'est un protocole clinique.\n\nDeuxièmement, la récupération est non linéaire. De nombreux clients décrivent un schéma d'amélioration apparente suivi de rechutes. C'est physiologiquement prévisible. Le plan de récupération doit en tenir compte.\n\nTroisièmement, les symptômes biologiques et psychologiques sont inséparables. L'anxiété et la dépression sont courantes dans le Long COVID — en partie comme réponse au handicap, et en partie comme effets neurologiques directs du virus. Les deux doivent être traités en parallèle, pas séquentiellement.\n\nChez Surf Your Life, nous travaillons avec les clients atteints de Long COVID en utilisant un protocole de rythme structuré, une surveillance régulière via le portail, et une supervision psychiatrique pour s'assurer que les symptômes psychologiques reçoivent l'attention appropriée."
-      },
-      {
-        "slug": "midlife-reinvention-the-clinical-case",
-        "title": "Réinvention à mi-vie: l'argument clinique pour agir délibérément",
-        "date": "2026-01-14",
-        "category": "Réinvention",
-        "excerpt": "Les transitions à mi-vie ne sont pas des crises. Ce sont des événements développementaux prévisibles avec des schémas identifiables — et ils se passent mieux avec une structure.",
-        "body": "Le cadrage de la «crise de la quarantaine» rend un mauvais service aux gens. Il pathologise ce qui est, dans la plupart des cas, une transition développementale prévisible — une recalibration de l'identité, des valeurs et de la direction qui tend à se produire entre 40 et 55 ans.\n\nLa recherche sur les transitions à mi-vie (Levinson, Vaillant, l'Étude Harvard sur le développement adulte) est cohérente: les personnes qui naviguent bien cette période ne sont pas celles qui évitent l'inconfort, mais celles qui s'y engagent délibérément. La transition implique du deuil (pour les chemins non empruntés), une révision de l'identité et, finalement, un sens de soi plus intégré.\n\nLe problème est que la plupart des personnes hautement fonctionnelles n'ont pas de cadre pour cela. Elles sont habiles à accomplir des choses — à exécuter des objectifs clairs avec des résultats mesurables. La mi-vie leur demande d'opérer dans l'ambiguïté, de rester dans le non-savoir et de prendre des décisions qui ne peuvent pas être optimisées.\n\nUn programme bien structuré crée les conditions pour que ce travail se déroule en toute sécurité. Cela signifie: d'abord la stabilité physique (sommeil, exercice, régulation de base), un tableau clinique clair (distinguer la transition développementale de la dépression ou du burnout) et un processus de réintégration structuré à mesure que de nouvelles directions émergent.\n\nNous travaillons avec de nombreux clients pour qui la question n'est pas «comment puis-je retrouver là où j'étais?» mais «à quoi est-ce que je veux vraiment que ma vie ressemble?» Cette question mérite une attention sérieuse — et un soutien sérieux."
-      }
-    ]
+    "writtenBy": "Rédigé par {author}",
+    "reviewedBy": "Relu par {reviewer}",
+    "sources": "Sources"
   },
   "auth": {
     "panel": {
@@ -309,7 +276,7 @@
   },
   "contact": {
     "title": "Prendre contact",
-    "subtitle": "Parlez-nous de votre situation. Nous vous contacterons dans les 24 heures pour discuter si ce programme vous convient.",
+    "subtitle": "Parlez-nous de votre situation. Nous vous recontacterons pour discuter si ce programme vous convient.",
     "name": "Votre nom",
     "namePlaceholder": "Dr. Marie Dupont",
     "emailPlaceholder": "vous@exemple.fr",
@@ -319,10 +286,10 @@
     "messagePlaceholder": "Bref aperçu de votre situation — burnout, Long COVID, transition de carrière…",
     "submit": "Envoyer le message",
     "loading": "Envoi…",
-    "privacy": "Nous répondons dans les 24 heures. Vos informations restent privées.",
+    "privacy": "Votre message est enregistré dans le portail, où l'équipe de la clinique peut le lire. Ce formulaire n'est pas surveillé en permanence : en cas d'urgence, appelez le 144 ou La Main Tendue au 143.",
     "error": "Une erreur s'est produite. Veuillez réessayer.",
     "successTitle": "Nous avons reçu votre message",
-    "successBody": "Vous aurez de nos nouvelles dans les 24 heures. En attendant, n'hésitez pas à créer votre compte et à compléter votre profil.",
+    "successBody": "Nous vous recontacterons. En attendant, n'hésitez pas à créer votre compte et à compléter votre profil.",
     "createAccount": "Créer votre compte",
     "backHome": "Retour à l'accueil"
   },
@@ -612,7 +579,7 @@
     },
     "book": {
       "title": "Réserver un service",
-      "subtitle": "Réservez du temps avec nos équipements et espaces. Nous confirmerons dans les 24 heures.",
+      "subtitle": "Réservez du temps avec nos équipements et espaces. Nous confirmerons votre réservation.",
       "preferredDate": "Date souhaitée",
       "preferredTime": "Heure souhaitée",
       "morning": "Matin (8–12)",
@@ -624,7 +591,7 @@
       "submitBooking": "Demander une réservation",
       "submitting": "Envoi en cours…",
       "successTitle": "Demande de réservation envoyée",
-      "successBody": "Nous confirmerons votre réservation dans les 24 heures. Vous la verrez ci-dessous.",
+      "successBody": "Nous confirmerons votre réservation. Vous la verrez ci-dessous.",
       "noBookings": "Pas encore de réservations",
       "yourBookings": "Vos réservations",
       "statusPending": "En attente",
@@ -1582,7 +1549,7 @@
     "metaTitle": "Politique de confidentialité",
     "metaDescription": "Comment Surf Your Life collecte, traite et protège vos données personnelles et de santé, et quels prestataires les reçoivent.",
     "title": "Politique de confidentialité",
-    "updated": "Dernière mise à jour : octobre 2026 · S’applique à surf-your-life.orangecat.ch et au portail client Surf Your Life",
+    "updated": "Dernière mise à jour : décembre 2026 · S’applique à surf-your-life.orangecat.ch et au portail client Surf Your Life",
     "controller": {
       "heading": "1. Responsable du traitement",
       "intro": "Le responsable du traitement de vos données personnelles est :",
@@ -1605,7 +1572,6 @@
         "portal": "Fournir et personnaliser le portail client et les fonctions de suivi de santé.",
         "practitioners": "Permettre aux praticiens de suivre vos progrès et de vous accompagner cliniquement.",
         "communication": "Communiquer avec vous au sujet de votre programme et de vos rendez-vous.",
-        "analytics": "Améliorer notre service grâce à des analyses anonymisées et agrégées.",
         "legal": "Respecter nos obligations légales selon le droit suisse et européen."
       },
       "basis": "La base légale du traitement des données de santé est votre consentement explicite (art. 6, par. 1, let. a et art. 9, par. 2, let. a RGPD ; art. 31 nLPD). Vous pouvez retirer votre consentement à tout moment — voir la section 7.",
@@ -1613,7 +1579,7 @@
     },
     "retention": {
       "heading": "4. Conservation des données",
-      "body": "Nous conservons vos données tant que votre compte est actif et au maximum 5 ans après sa clôture, sauf si le droit applicable impose une durée plus longue (p. ex. obligations suisses de conservation des dossiers médicaux). Les données de check-in et les dossiers de santé peuvent être soumis à une conservation minimale de 10 ans selon la législation sanitaire suisse."
+      "body": "Nous conservons vos données tant que votre compte existe. Le portail ne supprime rien automatiquement après un délai fixe. Vos données sont supprimées lorsque vous supprimez votre compte sur votre page de profil, ou lorsque vous nous le demandez par le formulaire de contact."
     },
     "processors": {
       "heading": "5. Sous-traitants",
@@ -1658,7 +1624,7 @@
         "access": "<b>d’accès</b> à une copie de toutes les données personnelles que nous détenons sur vous ;",
         "rectification": "<b>de rectification</b> des données inexactes ou incomplètes ;",
         "erasure": "<b>à l’effacement</b> (« droit à l’oubli ») — suppression de votre compte et de toutes les données associées, sous réserve des obligations légales de conservation ;",
-        "portability": "<b>à la portabilité</b> — recevoir vos données de check-in et de profil dans un format structuré et lisible par machine (JSON ou CSV) ;",
+        "portability": "<b>à la portabilité</b> — recevoir vos données de check-in et de profil dans un format structuré et lisible par machine (JSON) ;",
         "restriction": "<b>à la limitation</b> du traitement pendant l’examen d’un litige ;",
         "withdraw": "<b>de retirer votre consentement</b> à tout moment, sans effet sur les traitements antérieurs ;",
         "complaint": "<b>de déposer une plainte</b> auprès du Préposé fédéral à la protection des données et à la transparence (PFPDT) ou, pour les résidents de l’UE, auprès de votre autorité de contrôle."
@@ -1669,13 +1635,9 @@
       "heading": "8. Cookies",
       "body": "Nous n’utilisons que des cookies fonctionnels : pour vous garder connecté, pour sécuriser la connexion et pour mémoriser votre langue. Aucun cookie de suivi ou publicitaire n’est déposé. Nous n’utilisons ni Google Analytics ni outil de suivi similaire."
     },
-    "compliance": {
-      "heading": "9. Conformité légale",
-      "body": "Cette politique est conforme à la <b>loi fédérale sur la protection des données (nLPD)</b>, en vigueur depuis le 1er septembre 2023, et au <b>règlement général sur la protection des données de l’UE (RGPD)</b> lorsqu’il s’applique aux résidents de l’UE. En tant que portail de santé traitant des données sensibles, nous appliquons le plus haut niveau de protection."
-    },
     "changes": {
-      "heading": "10. Modifications de cette politique",
-      "body": "Nous pouvons mettre à jour cette politique lorsque nos services ou les exigences légales évoluent. Les modifications importantes sont communiquées par e-mail aux utilisateurs inscrits au moins 14 jours avant leur entrée en vigueur. La version actuelle est toujours disponible à cette adresse."
+      "heading": "9. Modifications de cette politique",
+      "body": "Nous pouvons mettre à jour cette politique lorsque nos services ou les exigences légales évoluent. La version actuelle est toujours disponible à cette adresse ; le mois de sa dernière modification figure en haut."
     }
   },
   "messenger": {

@@ -86,13 +86,7 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 
           <Section heading={t("purpose.heading")}>
             <Bullets
-              items={list("purpose.items", [
-                "portal",
-                "practitioners",
-                "communication",
-                "analytics",
-                "legal",
-              ])}
+              items={list("purpose.items", ["portal", "practitioners", "communication", "legal"])}
             />
             <p className={`${PROSE} mt-3`}>{t("purpose.basis")}</p>
             <p id="ai-consent" className={`${PROSE} mt-3`}>
@@ -156,10 +150,6 @@ export default async function PrivacyPage({ params }: { params: Promise<{ locale
 
           <Section heading={t("cookies.heading")}>
             <p className={PROSE}>{t("cookies.body")}</p>
-          </Section>
-
-          <Section heading={t("compliance.heading")}>
-            <p className={PROSE}>{rich("compliance.body")}</p>
           </Section>
 
           <Section heading={t("changes.heading")}>

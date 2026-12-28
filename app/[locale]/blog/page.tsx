@@ -5,14 +5,17 @@ import { MarketingNav } from "@/components/marketing/nav";
 import { MarketingFooter } from "@/components/marketing/footer";
 import { auth } from "@/lib/auth";
 import { ArrowLeft, ArrowRight } from "lucide-react";
-import type { Post } from "./types";
+import { notFound } from "next/navigation";
+import { publishedPosts } from "./types";
 
 export default async function BlogPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
   setRequestLocale(locale);
   const t = await getTranslations("blog");
   const session = await auth();
-  const posts = t.raw("posts") as Post[];
+  const posts = publishedPosts(t.has("posts") ? t.raw("posts") : []);
+
+  if (posts.length === 0) notFound();
 
   return (
     <div className="min-h-screen bg-white">

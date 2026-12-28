@@ -5,7 +5,8 @@ import { routing } from "@/i18n/routing";
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
 
-  const staticRoutes = ["/", "/faq", "/blog", "/contact"];
+  // "/blog" comes back with the first published post (docs/drafts/blog/README.md).
+  const staticRoutes = ["/", "/faq", "/contact"];
 
   const entries: MetadataRoute.Sitemap = [];
 
