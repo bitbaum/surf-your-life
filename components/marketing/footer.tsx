@@ -3,6 +3,7 @@
 import { Link } from "@/i18n/navigation";
 import { Waves } from "lucide-react";
 import { useTranslations } from "next-intl";
+import { CrisisNotice } from "@/components/crisis-notice";
 import { LocaleSwitcher } from "@/components/ui/locale-switcher";
 
 export function MarketingFooter() {
@@ -11,6 +12,7 @@ export function MarketingFooter() {
 
   return (
     <footer className="py-10 px-6 border-t border-border-subtle bg-surface">
+      <CrisisNotice className="max-w-5xl mx-auto mb-6 text-center sm:text-left" />
       <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
         <div className="flex items-center gap-2">
           <div className="w-6 h-6 rounded bg-brand flex items-center justify-center">

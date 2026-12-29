@@ -4,6 +4,7 @@ import { PortalSidebar } from "@/components/portal/sidebar";
 import { getClientUnreadThreadsCount } from "@/components/portal/unread-count";
 import { AiConsentProvider } from "@/components/portal/ai-consent/context";
 import { AiConsentScreen } from "@/components/portal/ai-consent/screen";
+import { CrisisNotice } from "@/components/crisis-notice";
 import { CLIENT_ROLE } from "@/lib/domain/auth";
 import { getAiConsent } from "@/lib/domain/ai-consent";
 
@@ -29,6 +30,7 @@ export default async function PortalLayout({ children }: { children: React.React
         <AiConsentProvider state={consent?.state ?? "unasked"}>
           {askForConsent ? <AiConsentScreen /> : children}
         </AiConsentProvider>
+        <CrisisNotice className="mt-10" />
       </main>
     </div>
   );

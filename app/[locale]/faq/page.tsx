@@ -3,6 +3,7 @@ import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { MarketingNav } from "@/components/marketing/nav";
 import { MarketingFooter } from "@/components/marketing/footer";
+import { CrisisNotice } from "@/components/crisis-notice";
 import { auth } from "@/lib/auth";
 import { FaqAccordion } from "./faq-accordion";
 import { ArrowLeft } from "lucide-react";
@@ -31,6 +32,8 @@ export default async function FaqPage({ params }: { params: Promise<{ locale: st
           <h1 className="text-3xl sm:text-4xl font-bold text-slate-900 mb-3">{t("title")}</h1>
           <p className="text-slate-500 text-lg">{t("subtitle")}</p>
         </div>
+
+        <CrisisNotice className="mb-8" />
 
         <FaqAccordion items={items} />
       </main>

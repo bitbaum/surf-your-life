@@ -1,4 +1,7 @@
 {
+  "crisis": {
+    "notice": "En cas d'urgence : <emergency>144</emergency>. En cas de crise : La Main Tendue, <helpline>143</helpline>. Ce site ne remplace pas une aide d'urgence."
+  },
   "nav": {
     "method": "Méthode",
     "forWhom": "Pour qui",
@@ -104,7 +107,7 @@
         },
         {
           "title": "Suivre & évoluer",
-          "body": "Des check-ins quotidiens dans le portail. Votre praticien peut les consulter, et le portail lui signale certains schémas. C'est votre praticien qui modifie votre programme, pas le portail."
+          "body": "Des check-ins quotidiens dans le portail. Votre équipe voit vos saisies lors de votre prochain rendez-vous. C'est votre praticien qui modifie votre programme, pas le portail."
         }
       ]
     },
@@ -161,7 +164,7 @@
       },
       {
         "q": "Comment fonctionne le portail numérique?",
-        "a": "Après l'inscription, vous accédez à votre portail personnel où vous effectuez des check-ins quotidiens (humeur, énergie, sommeil). Votre praticien peut consulter vos check-ins, et le portail lui signale certains schémas, par exemple une forte baisse d'énergie ou plusieurs jours sans check-in. Personne ne surveille le portail en permanence, et il ne remplace pas un rendez-vous. En cas d'urgence, appelez le 144 ; La Main Tendue répond au 143 jour et nuit."
+        "a": "Après l'inscription, vous accédez à votre portail personnel où vous effectuez des check-ins quotidiens (humeur, énergie, sommeil). Votre équipe voit vos saisies lors de votre prochain rendez-vous. Personne ne surveille le portail en permanence, et il ne remplace pas un rendez-vous. En cas d'urgence : 144, en cas de crise : 143 (La Main Tendue)."
       }
     ]
   },

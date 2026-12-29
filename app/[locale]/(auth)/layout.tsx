@@ -3,6 +3,7 @@
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { Waves } from "lucide-react";
+import { CrisisNotice } from "@/components/crisis-notice";
 import { BRAND_NAME } from "@/lib/constants";
 
 export default function AuthLayout({ children }: { children: React.ReactNode }) {
@@ -50,6 +51,7 @@ export default function AuthLayout({ children }: { children: React.ReactNode }) 
             </Link>
           </div>
           {children}
+          <CrisisNotice className="mt-8 text-center" />
         </div>
       </div>
     </div>

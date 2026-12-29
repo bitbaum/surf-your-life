@@ -1,4 +1,7 @@
 {
+  "crisis": {
+    "notice": "In an emergency: <emergency>144</emergency>. In a crisis: Die Dargebotene Hand helpline, <helpline>143</helpline>. This website does not replace emergency help."
+  },
   "nav": {
     "method": "Method",
     "forWhom": "For whom",
@@ -104,7 +107,7 @@
         },
         {
           "title": "Track & evolve",
-          "body": "Daily check-ins in the portal. Your practitioner can see them, and the portal flags certain patterns to them. Your practitioner changes your program; the portal does not."
+          "body": "Daily check-ins in the portal. Your team sees your entries at your next appointment. Your practitioner changes your program; the portal does not."
         }
       ]
     },
@@ -161,7 +164,7 @@
       },
       {
         "q": "How does the digital portal work?",
-        "a": "After registration, you get access to your personal portal where you complete daily check-ins (mood, energy, sleep). Your practitioner can see your check-ins, and the portal flags certain patterns to them, such as a sharp drop in energy or several missed days. Nobody watches the portal around the clock, and it does not replace an appointment. In an emergency call 144; the helpline 143 (Die Dargebotene Hand) answers day and night."
+        "a": "After registration, you get access to your personal portal where you complete daily check-ins (mood, energy, sleep). Your team sees your entries at your next appointment. Nobody watches the portal around the clock, and it does not replace an appointment. In an emergency: 144, in a crisis: 143 (Die Dargebotene Hand)."
       }
     ]
   },
