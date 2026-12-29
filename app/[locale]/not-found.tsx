@@ -1,6 +1,7 @@
 import { useTranslations } from "next-intl";
 import { Waves } from "lucide-react";
 import { Link } from "@/i18n/navigation";
+import { CrisisNotice } from "@/components/crisis-notice";
 import { Button } from "@/components/ui/button";
 
 export default function NotFound() {
@@ -21,6 +22,7 @@ export default function NotFound() {
           <Button variant="outline">{t("dashboard")}</Button>
         </Link>
       </div>
+      <CrisisNotice className="mt-10" />
     </div>
   );
 }

@@ -4,6 +4,7 @@ import { useState } from "react";
 import { useTranslations } from "next-intl";
 import { Link } from "@/i18n/navigation";
 import { MarketingNav } from "@/components/marketing/nav";
+import { CrisisNotice } from "@/components/crisis-notice";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ProseField } from "@/components/ui/prose-field";
@@ -47,6 +48,7 @@ export default function ContactPage() {
       <MarketingNav />
 
       <div className="max-w-xl mx-auto px-6 pt-32 pb-24">
+        <CrisisNotice className="mb-10" />
         {sent ? (
           <div className="text-center">
             <div className="w-14 h-14 rounded-full bg-teal-50 flex items-center justify-center mx-auto mb-6">

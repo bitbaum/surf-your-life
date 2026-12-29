@@ -1,4 +1,7 @@
 {
+  "crisis": {
+    "notice": "Im Notfall: <emergency>144</emergency>. In einer Krise: Die Dargebotene Hand, <helpline>143</helpline>. Diese Website ersetzt keine Notfallhilfe."
+  },
   "nav": {
     "method": "Methode",
     "forWhom": "Für wen",
@@ -104,7 +107,7 @@
         },
         {
           "title": "Verfolgen & weiterentwickeln",
-          "body": "Tägliche Check-ins im Portal. Ihre Therapeutin oder Ihr Therapeut kann sie einsehen, und das Portal weist sie oder ihn auf bestimmte Muster hin. Ihr Programm ändert Ihre Therapeutin oder Ihr Therapeut, nicht das Portal."
+          "body": "Tägliche Check-ins im Portal. Ihr Team sieht Ihre Einträge beim nächsten Termin. Ihr Programm ändert Ihre Therapeutin oder Ihr Therapeut, nicht das Portal."
         }
       ]
     },
@@ -161,7 +164,7 @@
       },
       {
         "q": "Wie funktioniert das digitale Portal?",
-        "a": "Nach der Registrierung erhalten Sie Zugang zu Ihrem persönlichen Portal, in dem Sie tägliche Check-ins (Stimmung, Energie, Schlaf) durchführen. Ihre Therapeutin oder Ihr Therapeut kann Ihre Check-ins einsehen, und das Portal weist sie oder ihn auf bestimmte Muster hin, etwa einen starken Energieabfall oder mehrere ausgelassene Tage. Niemand überwacht das Portal rund um die Uhr, und es ersetzt keinen Termin. Im Notfall wählen Sie 144; die Dargebotene Hand ist unter 143 Tag und Nacht erreichbar."
+        "a": "Nach der Registrierung erhalten Sie Zugang zu Ihrem persönlichen Portal, in dem Sie tägliche Check-ins (Stimmung, Energie, Schlaf) durchführen. Ihr Team sieht Ihre Einträge beim nächsten Termin. Niemand überwacht das Portal rund um die Uhr, und es ersetzt keinen Termin. Im Notfall: 144, bei Krisen: 143 (Die Dargebotene Hand)."
       }
     ]
   },
